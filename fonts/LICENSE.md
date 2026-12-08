@@ -2,20 +2,37 @@
 
 Všechna písma jsou pod licencí SIL Open Font License 1.1 (OFL), která dovoluje užití i v komerčním softwaru; písma se nesmí prodávat samostatně. Stažena z Google Fonts 15. 9. 2026, podmnožiny latin a latin-ext (čeština).
 
-- Baloo 2, copyright Ek Type (https://github.com/EkType/Baloo2)
-- Nunito, copyright The Nunito Project Authors, Vernon Adams a další (https://github.com/googlefonts/nunito)
-- Patrick Hand, copyright Patrick Wagesreiter (https://fonts.google.com/specimen/Patrick+Hand)
-- Spectral, copyright Production Type (https://github.com/productiontype/Spectral)
+## Autorské údaje
 
-## Text licence
+### Baloo 2
+
+Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+
+[Původní licenční soubor](https://raw.githubusercontent.com/google/fonts/8e0cd05881f3ae5e933ba4161103005a3e841ce0/ofl/baloo2/OFL.txt)
+
+### Nunito
+
+Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+
+[Původní licenční soubor](https://raw.githubusercontent.com/google/fonts/a5bd0ea86b2576f86672aab557a6024d272187a5/ofl/nunito/OFL.txt)
+
+### Patrick Hand
+
+Copyright (c) 2010-2012 Patrick Wagesreiter (mail@patrickwagesreiter.at)
+
+[Původní licenční soubor](https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/patrickhand/OFL.txt)
+
+### Spectral
+
+Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)
+
+[Původní licenční soubor](https://raw.githubusercontent.com/google/fonts/9c96641e1f222219ce1fd949e919f0258b6ec2ee/ofl/spectral/OFL.txt)
+
+## Společný text licence SIL Open Font License 1.1
+
+Následující licence platí pro všechny čtyři výše uvedené rodiny písem.
 
 ```
-Copyright (c) <dates>, <Copyright Holder> (<URL|email>),
-with Reserved Font Name <Reserved Font Name>.
-Copyright (c) <dates>, <additional Copyright Holder> (<URL|email>),
-with Reserved Font Name <additional Reserved Font Name>.
-Copyright (c) <dates>, <additional Copyright Holder> (<URL|email>).
-
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 https://openfontlicense.org
